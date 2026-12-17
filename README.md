@@ -110,6 +110,19 @@ When starting from an existing application, competitor product, minified web bun
 
 ---
 
+## 🧠 Personal Memory & Communication Protocol (Bre Mode)
+
+ARTI3 supports a local personal memory layer (`MEMORY.md`) alongside a built-in **Bre Mode** communication protocol (*Friendly outside. Rigorous inside.*) and a Tri-Role Collaboration Model (**Human in Command** -> **ARTI3 Thinking Partner** -> **Angrav Execution Engine**).
+
+- **Privacy-First by Design:** `MEMORY.md` is explicitly listed in `.gitignore` so personal context, career details, and project history stay local and never leak to public repositories.
+- **Getting Started with Personal Memory:**
+  ```bash
+  cp MEMORY.example.md MEMORY.md
+  ```
+  Fill in your local `MEMORY.md`, and ARTI3 will automatically load it at session start while treating historical entries carefully and adapting tone to the task.
+
+---
+
 ## 📦 Installation & Usage
 
 ### 1. Antigravity & Gemini CLI

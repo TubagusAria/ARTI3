@@ -1,0 +1,4 @@
+# Personal memory file (keep private, never commit to public repo)
+MEMORY.md
+.env
+.env.*
